@@ -2,6 +2,10 @@
 
 Учебный проект [ЦУ × GigaChat](https://docs.google.com/document/d/1b9TwmlMdw-5nM6za_UOgJqbkq5CmkgUEwfKeB8PyVLo/edit?tab=t.0#heading=h.cqbfbfh4eqrc).
 
+## Удивительный факт
+
+Если прогнать README.md и RESULTS.md через выбранную мной модель то она скажет что оба файла... сгенерированные..........
+
 ## Офлайн-разметка
 
 Проверено на Python 3.11.16 и macOS arm64. Для текущего TF‑IDF-бейзлайна достаточно CPU, CUDA и GPU не нужны. Вход — UTF‑8 JSONL со строковыми полями `id` и `text`, выход — CSV с колонками `id,score,pred`. Обрабатываются первые 10 000 символов. Вызовов внешних API при разметке нет.
