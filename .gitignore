@@ -1,0 +1,8 @@
+/artifacts/
+/official/*.parquet
+/official/*.jsonl
+/official/*.csv
+__pycache__/
+/.venv/
+
+/.cache/

@@ -1,0 +1,8 @@
+{"id": "wiki-0-en", "lang": "en", "source_label": 0, "editor": "qwen2.5:3b", "original_score": 1.0197250076461035, "revised_score": 0.7563594348842786, "original_pred": 1, "revised_pred": 1}
+{"id": "wiki-3-en", "lang": "en", "source_label": 0, "editor": "qwen2.5:3b", "original_score": 0.5683941716817209, "revised_score": 0.6519416391052761, "original_pred": 1, "revised_pred": 1}
+{"id": "wiki-4-en-gemma3:1b-rewrite", "lang": "en", "source_label": 1, "editor": "qwen2.5:3b", "original_score": 2.5792169718335103, "revised_score": 2.671839833022214, "original_pred": 1, "revised_pred": 1}
+{"id": "wiki-2-en-llama3.2:1b-continue", "lang": "en", "source_label": 1, "editor": "qwen2.5:3b", "original_score": 0.335602954244564, "revised_score": 0.016765798868036974, "original_pred": 1, "revised_pred": 0}
+{"id": "wiki-4-ru", "lang": "ru", "source_label": 0, "editor": "qwen2.5:3b", "original_score": -0.4989744298478618, "revised_score": -0.43552256646980414, "original_pred": 0, "revised_pred": 0}
+{"id": "wiki-2-ru", "lang": "ru", "source_label": 0, "editor": "qwen2.5:3b", "original_score": -0.26487851767140036, "revised_score": -0.2604269926664715, "original_pred": 0, "revised_pred": 0}
+{"id": "wiki-1-ru-llama3.2:1b-summary", "lang": "ru", "source_label": 1, "editor": "qwen2.5:3b", "original_score": -0.16795722219826192, "revised_score": 0.15765232097888138, "original_pred": 0, "revised_pred": 1}
+{"id": "wiki-3-ru-gemma3:1b-title", "lang": "ru", "source_label": 1, "editor": "qwen2.5:3b", "original_score": 1.682221698336492, "revised_score": 1.9874054913280625, "original_pred": 1, "revised_pred": 1}
